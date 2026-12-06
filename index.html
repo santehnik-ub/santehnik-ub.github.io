@@ -10,12 +10,12 @@
 
   <!-- ===== 2. GOOGLE-Д ЗОРИУЛСАН МЭДЭЭЛЭЛ (SEO) ===== -->
   <!-- Google хайлтын үр дүнд гарах гарчиг -->
-  <title>Сантехникийн дуудлага, засвар – Баянзүрх, Сүхбаатар | 8052 1499</title>
+  <title>Сантехникийн дуудлага, засвар – Баянзүрх, Сүхбаатар, Хан-Уул | 8052 1499</title>
   <!-- Google хайлтын үр дүнд гарчгийн доор гарах тайлбар -->
-  <meta name="description" content="Сантехникийн дуудлага, засвар Улаанбаатарт. Холигч, хаалт, угаалтуур, суултуур суурилуулах, сифон солих, угаалгын машин холбох, жорлон, угаалтуурын бөглөрөл арилгах. Баянзүрх, Сүхбаатар дүүрэг. Утас: 8052 1499">
+  <meta name="description" content="Сантехникийн дуудлага, засвар Улаанбаатарт. Холигч, хаалт, угаалтуур, суултуур суурилуулах, сифон солих, угаалгын машин холбох, жорлон, угаалтуурын бөглөрөл арилгах. Баянзүрх, Сүхбаатар, Хан-Уул дүүргийн зүүн хэсэг. Утас: 8052 1499">
   <!-- Facebook, Messenger-т линк хуваалцахад гарах мэдээлэл -->
   <meta property="og:title" content="Сантехникийн дуудлага, засвар – 8052 1499">
-  <meta property="og:description" content="Туршлагатай, мэргэжлийн сантехникч гэрт тань очиж засна. Баянзүрх, Сүхбаатар дүүрэг.">
+  <meta property="og:description" content="Туршлагатай, мэргэжлийн сантехникч гэрт тань очиж засна. Баянзүрх, Сүхбаатар, Хан-Уул дүүрэг.">
   <meta property="og:type" content="website">
 
   <!-- Google-д "энэ бол сантехникийн бизнес" гэж ойлгуулах бүтэцтэй мэдээлэл -->
@@ -27,7 +27,8 @@
     "telephone": "+97680521499",
     "areaServed": [
       { "@type": "AdministrativeArea", "name": "Баянзүрх дүүрэг, Улаанбаатар" },
-      { "@type": "AdministrativeArea", "name": "Сүхбаатар дүүрэг, Улаанбаатар" }
+      { "@type": "AdministrativeArea", "name": "Сүхбаатар дүүрэг, Улаанбаатар" },
+      { "@type": "AdministrativeArea", "name": "Хан-Уул дүүрэг, Улаанбаатар" }
     ],
     "address": { "@type": "PostalAddress", "addressLocality": "Улаанбаатар", "addressCountry": "MN" },
     "sameAs": [
@@ -56,7 +57,7 @@
       color: var(--tekst);
       line-height: 1.6;
       background: #fff;
-      padding-bottom: 80px; /* доод талын "Залгах" товчинд зай гаргана */
+      padding-bottom: 84px; /* доод талын "Мессеж / Залгах" товчинд зай гаргана */
     }
 
     /* Агуулгыг голлуулж, хэт өргөн болгохгүй */
@@ -152,11 +153,16 @@
     /* --- Утсан дээр доор нь байнга харагдах "Залгах" товч --- */
     .zalgah-dood {
       position: fixed; left: 12px; right: 12px; bottom: 12px;
-      background: var(--shar); color: var(--har);
-      text-align: center; padding: 16px; border-radius: 12px;
-      font-weight: 800; font-size: 1.1rem; text-decoration: none;
+      display: flex; gap: 10px;
+    }
+    /* Хоёр товч тэнцүү өргөнтэй */
+    .zalgah-dood a {
+      flex: 1; text-align: center; padding: 16px 8px; border-radius: 12px;
+      font-weight: 800; font-size: 1.05rem; text-decoration: none;
       box-shadow: 0 4px 14px rgba(0,0,0,.25);
     }
+    .dood-msg { background: var(--har); color: #fff; }      /* Мессеж – хар хөх */
+    .dood-utas { background: var(--shar); color: var(--har); } /* Залгах – улбар шар */
     /* Том дэлгэц (компьютер) дээр доод товчийг нууна */
     @media (min-width: 768px) {
       .zalgah-dood { display: none; }
@@ -182,12 +188,12 @@
 
       <!-- Гол гарчиг (Google хамгийн их анхаардаг хэсэг) -->
       <h1>Сантехникийн дуудлага, засвар</h1>
-      <p>Туршлагатай, мэргэжлийн сантехникч гэрт тань очиж засна. Баянзүрх, Сүхбаатар дүүрэг.</p>
+      <p>Туршлагатай, мэргэжлийн сантехникч гэрт тань очиж засна. Баянзүрх, Сүхбаатар, Хан-Уул дүүргийн зүүн хэсэг.</p>
 
       <!-- Залгах болон Messenger товч -->
       <div class="tovch-mor">
-        <a class="tovch tovch-shar" href="tel:+97680521499">📞 8052 1499</a>
         <a class="tovch tovch-tsagaan" href="https://m.me/1045127258684442">💬 Messenger</a>
+        <a class="tovch tovch-shar" href="tel:+97680521499">📞 8052 1499</a>
       </div>
     </div>
   </header>
@@ -249,6 +255,7 @@
       <div class="bus-jagsaalt">
         <span class="bus">Баянзүрх дүүрэг</span>
         <span class="bus">Сүхбаатар дүүрэг</span>
+        <span class="bus">Хан-Уул дүүргийн зүүн хэсэг</span>
         <span class="bus">Бөхийн өргөө орчим</span>
         <span class="bus">13-р хороолол</span>
       </div>
@@ -311,7 +318,32 @@
   </footer>
 
   <!-- Утсан дээр доор нь байнга харагдах залгах товч -->
-  <a class="zalgah-dood" href="tel:+97680521499">📞 Залгах: 8052 1499</a>
+  <div class="zalgah-dood">
+    <a class="dood-msg" href="https://m.me/1045127258684442">💬 Мессеж бичих</a>
+    <a class="dood-utas" href="tel:+97680521499">📞 Залгах</a>
+  </div>
+
+  <!-- Messenger товч дарахад утсан дээр Messenger аппыг шууд нээх -->
+  <script>
+    // Утас (iPhone/Android) эсэхийг шалгана
+    var utas = /iPhone|iPad|Android/i.test(navigator.userAgent);
+    // m.me гэсэн бүх линкийг олно
+    document.querySelectorAll('a[href^="https://m.me/"]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        if (!utas) return;            // Компьютер дээр ердийнхөөрөө нээгдэнэ
+        e.preventDefault();           // Вэб хуудас руу орохыг түр зогсооно
+        var ehlel = Date.now();
+        // 1) Messenger аппыг шууд нээх оролдлого
+        window.location.href = 'fb-messenger://user-thread/1045127258684442';
+        // 2) Апп суугаагүй бол 1.5 секундын дараа вэб хувилбар руу шилжинэ
+        setTimeout(function () {
+          if (!document.hidden && Date.now() - ehlel < 3000) {
+            window.location.href = a.href;
+          }
+        }, 1500);
+      });
+    });
+  </script>
 
 </body>
 </html>
